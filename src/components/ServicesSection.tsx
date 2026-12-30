@@ -7,6 +7,7 @@ import {
   Music, 
   Code2 
 } from 'lucide-react';
+import MyCityRozgar from '@/components/MyCityRozgar';
 
 const services = [
   {
@@ -87,6 +88,8 @@ const ServicesSection = () => {
             </div>
           ))}
         </div>
+
+        <MyCityRozgar />
       </div>
     </section>
   );
